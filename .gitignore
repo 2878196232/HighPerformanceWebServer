@@ -1,0 +1,19 @@
+# 编译生成的可执行文件
+client
+echoServer
+
+# 核心转储文件（程序崩溃时生成的 core 文件）
+core
+core.*
+
+# 临时文件
+*.tmp
+*.swp  # VS Code 临时交换文件
+
+# 日志文件（若项目有日志文件夹，也可添加）
+logs/
+*.log
+
+# 隐藏文件夹（如 .vscode 是 VS Code 配置，无需上传）
+.vscode/
+.git/  # Git 本身的仓库文件，无需手动添加（Git 会自动忽略）
